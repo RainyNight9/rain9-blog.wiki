@@ -2,3 +2,4 @@
 
 - [x] Practicing calligraphy
 - [x] Learning English
+- [x] Skipping rope
