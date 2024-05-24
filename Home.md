@@ -6,6 +6,12 @@
 - [ ] Learning English
 - [ ] Skipping rope
 
+## 2024-05-23
+
+- [x] Practicing calligraphy
+- [x] Learning English
+- [x] Skipping rope
+
 ## 2024-05-22
 
 - [x] Practicing calligraphy
