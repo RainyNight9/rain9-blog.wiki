@@ -1,6 +1,6 @@
 # Daily check‐in
 
-## 2024-05-23
+## 2024-05-24
 
 - [ ] Practicing calligraphy
 - [ ] Learning English
