@@ -1,12 +1,19 @@
 # Daily check‐in
 
+## 2024-05-27
+
+- [ ] Practicing calligraphy
+- [ ] Learning English
+- [ ] Skipping rope
+
+>On my business trip, so...
 ## 2024-05-26
 
 - [ ] Practicing calligraphy
 - [ ] Learning English
 - [ ] Skipping rope
 
-On my business trip, so...
+>On my business trip, so...
 
 ## 2024-05-25
 
