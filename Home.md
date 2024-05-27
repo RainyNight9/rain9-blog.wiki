@@ -6,6 +6,8 @@
 - [ ] Learning English
 - [ ] Skipping rope
 
+On my business trip, so...
+
 ## 2024-05-25
 
 - [x] Practicing calligraphy
