@@ -1,10 +1,17 @@
 # Daily check‐in
 
+## 2024-05-28
+
+
+
 ## 2024-05-27
 
 - [ ] Practicing calligraphy
 - [ ] Learning English
 - [ ] Skipping rope
+- [x] Took 20000 steps
+- [x] Check in at Changsha Wuyi Square
+- [x] Check in at Changsha Dufu Jiangge
 
 >On business trips...
 
