@@ -4,7 +4,7 @@
 
 - [x] Practicing calligraphy
 - [x] Learning English
-- [ ] Skipping rope
+- [x] Skipping rope
 
 ## 2024-06-05
 
