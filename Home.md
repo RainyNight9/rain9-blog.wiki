@@ -1,10 +1,15 @@
 # Daily check‐in
 
+## 2024-06-13
+
+- [ ] Practicing calligraphy
+- [ ] Learning English
+- [ ] Skipping rope
 
 ## 2024-06-12
 
 - [x] Practicing calligraphy
-- [ ] Learning English
+- [x] Learning English
 - [ ] Skipping rope
 
 ## 2024-06-11
