@@ -2,8 +2,8 @@
 
 ## 2024-06-15
 
-- [ ] Practicing calligraphy
-- [ ] Learning English
+- [x] Practicing calligraphy
+- [x] Learning English
 - [ ] Skipping rope
 
 ## 2024-06-14
