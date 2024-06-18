@@ -2,6 +2,7 @@
 
 ## 2024-06-18
 
+- [x] Earthworm
 - [x] Practicing calligraphy
 - [x] Learning English
 - [ ] Skipping rope
