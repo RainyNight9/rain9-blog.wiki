@@ -1,5 +1,13 @@
 # Daily check‐in
 
+## 2024-06-19
+
+- [ ] Earthworm
+- [ ] Practicing calligraphy
+- [ ] Learning English
+- [ ] Skipping rope
+- [ ] Learning Math
+
 ## 2024-06-18
 
 - [x] Earthworm
