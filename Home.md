@@ -8,6 +8,14 @@
 - [ ] Skipping rope
 - [ ] Learning Math
 
+## 2024-06-19
+
+- [X] Earthworm
+- [x] Practicing calligraphy
+- [ ] Learning English
+- [ ] Skipping rope
+- [ ] Learning Math
+
 ## 2024-06-18
 
 - [x] Earthworm
