@@ -4,7 +4,7 @@
 
 - [x] Practicing calligraphy
 - [x] Learning English
-- [ ] Learning Math
+- [x] Learning Math
 
 ## 2024-06-19
 
