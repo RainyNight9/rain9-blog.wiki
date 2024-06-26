@@ -1,5 +1,12 @@
 # Daily check‐in
 
+
+## 2024-06-26
+
+- [x] Practicing calligraphy
+- [x] Learning English
+- [x] Learning Math
+
 ## 2024-06-25
 
 - [x] Practicing calligraphy
