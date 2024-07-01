@@ -2,10 +2,10 @@
 
 ## 2024-07-01
 
-- [ ] Practicing calligraphy
-- [ ] Learning English
-- [ ] Learning Math
-- [ ] 
+- [x] Practicing calligraphy
+- [x] Learning English
+- [x] Learning Math
+- [x] "Xian ni" - Wang Lin jie ying le
 
 ## 2024-06-30
 
