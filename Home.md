@@ -1,5 +1,19 @@
 # Daily check‐in
 
+## 2024-07-01
+
+- [ ] Practicing calligraphy
+- [ ] Learning English
+- [ ] Learning Math
+- [ ] 
+
+## 2024-06-30
+
+- [x] Practicing calligraphy
+- [x] Learning English
+- [x] Learning Math
+- [x] "Fighting through the Sky"
+
 ## 2024-06-29
 
 - [x] Practicing calligraphy
