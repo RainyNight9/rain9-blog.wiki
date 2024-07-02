@@ -1,5 +1,13 @@
 # Daily check‐in
 
+## 2024-07-02
+
+- [x] Practicing calligraphy
+- [x] Learning English
+- [x] Learning Math
+- [x] "Swallowed Star" - Mechanical spacecraft
+- [x] "Refining for 100000 years" - Lingshui Soul
+
 ## 2024-07-01
 
 - [x] Practicing calligraphy
