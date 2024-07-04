@@ -1,5 +1,20 @@
 # Daily check‐in
 
+## 2024-07-04
+
+- [x] "Divine Seal Throne" - The destined son of the forest python tribe
+- [x] Practicing calligraphy
+- 
+
+## 2024-07-03
+
+- [x] "Covering the Sky" - Ye Fan has reached the realm of the Divine Bridge
+- [x] "A thought of eternity" - The third season has started...
+- [x] Practicing calligraphy
+- [x] Learning English
+- [ ] Learning Math - a little
+- [x] "Sea and Sky Eagle" - Carrier Navigation Flight
+
 ## 2024-07-02
 
 - [x] Practicing calligraphy
