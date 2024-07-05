@@ -4,7 +4,9 @@
 
 - [x] "Divine Seal Throne" - The destined son of the forest python tribe
 - [x] Practicing calligraphy
-- 
+- [x] Learning English
+- [ ] Learning Math - not at all
+- [x] "Sea and Sky Eagle" - Carrier Navigation Flight
 
 ## 2024-07-03
 
